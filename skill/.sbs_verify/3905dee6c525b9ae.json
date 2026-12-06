@@ -1,0 +1,16 @@
+{
+ "image": "C:\\Users\\Tianyue.Wang23\\Downloads\\dsh\\3DSBSmodel\\raw\\2026-12-06b\\SV_20261206_132641.jpg",
+ "box": [
+  620,
+  218,
+  1030,
+  867
+ ],
+ "name": "椅子",
+ "verdict": "FAIL",
+ "problems": [
+  "the object continues past the box on 3 sides at the same depth — the box is cutting it, so the measurement would cover only part of it. Enlarge the box until the silhouette is fully inside."
+ ],
+ "warnings": [],
+ "two_faces": false
+}

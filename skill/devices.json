@@ -1,0 +1,21 @@
+{
+  "_comment": [
+    "Only baselines that were actually established belong here, with the method that established",
+    "them. 'photo' and 'video' can differ on the same device: the Beam Pro reports 50.0 mm for",
+    "stills and roughly 42.4 mm for video, because the video mode crops the sensors and with them",
+    "the effective baseline. Guessing which applies to a new file is how every size ends up wrong",
+    "by a constant factor, so probe.py says which entry it used and calls an assumption an",
+    "assumption."
+  ],
+  "Xreal Beam Pro": {
+    "aliases": ["beam pro", "xreal", "nreal"],
+    "photo": {
+      "baseline_mm": 50.0,
+      "source": "back-solved from a 527 mm monitor: 49.8 mm (0.4% off) — measured, not quoted"
+    },
+    "video": {
+      "baseline_mm": 42.4,
+      "source": "inferred from the sensor crop; NOT independently verified"
+    }
+  }
+}

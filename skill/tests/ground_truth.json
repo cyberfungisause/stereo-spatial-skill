@@ -1,0 +1,30 @@
+{
+  "_comment": [
+    "Objects whose real size was measured with a ruler. The absolute accuracy of this skill lives",
+    "or dies on these numbers, and they only exist for one room, so they are optional: selftest",
+    "skips them when the photos are absent and relies on the synthetic check instead."
+  ],
+  "cases": [
+    {
+      "name": "monitor",
+      "photo": "C:/Users/Tianyue.Wang23/Downloads/dsh/3DSBSmodel/out/deploy/measure-3dsbs/photos/bright/SV_20261205_205057.jpg",
+      "box": [1355, 700, 2585, 1450],
+      "truth_cm": [52.7, 29.6],
+      "width_line": "centroid"
+    },
+    {
+      "name": "keyboard",
+      "photo": "C:/Users/Tianyue.Wang23/Downloads/dsh/3DSBSmodel/out/deploy/measure-3dsbs/photos/bright/SV_20261205_205057.jpg",
+      "box": [1280, 1615, 2430, 1955],
+      "truth_cm": [44.0, 13.5],
+      "width_line": "centroid"
+    },
+    {
+      "name": "laptop",
+      "photo": "C:/Users/Tianyue.Wang23/Downloads/dsh/3DSBSmodel/out/deploy/measure-3dsbs/photos/bright/SV_20261205_205051.jpg",
+      "box": [2242, 1420, 3235, 1990],
+      "truth_cm": [32.06, 20.82],
+      "width_line": "front"
+    }
+  ]
+}

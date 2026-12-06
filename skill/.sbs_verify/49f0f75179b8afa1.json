@@ -1,0 +1,16 @@
+{
+ "image": "C:\\Users\\Tianyue.Wang23\\Downloads\\dsh\\3DSBSmodel\\raw\\12月5日\\SV_20261205_205057.jpg",
+ "box": [
+  1355,
+  700,
+  2585,
+  1450
+ ],
+ "name": "显示器",
+ "verdict": "WARN",
+ "problems": [],
+ "warnings": [
+  "a second surface sits 93% away in depth (9 px vs 120 px) — probably the background; the scale may lock onto it"
+ ],
+ "two_faces": false
+}

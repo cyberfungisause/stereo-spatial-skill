@@ -1,0 +1,124 @@
+{
+ "grid": [
+  {
+   "mode": "sfm",
+   "steps": 5000,
+   "depth_weight": 0.5,
+   "scaled": false,
+   "tag": "B_sfm_dw0p5_5000",
+   "psnr": 27.9,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 97.8,
+   "exit": 0
+  },
+  {
+   "mode": "sfm",
+   "steps": 10000,
+   "depth_weight": 0.5,
+   "scaled": false,
+   "tag": "B_sfm_dw0p5_10000",
+   "psnr": 28.29,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 215.5,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 5000,
+   "depth_weight": 0.5,
+   "scaled": false,
+   "tag": "C_depth_dw0p5_5000",
+   "psnr": 27.87,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 112.1,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 10000,
+   "depth_weight": 0.5,
+   "scaled": false,
+   "tag": "C_depth_dw0p5_10000",
+   "psnr": 28.7,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 236.5,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 5000,
+   "depth_weight": 2.0,
+   "scaled": false,
+   "tag": "C_depth_dw2p0_5000",
+   "psnr": 26.92,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 161.7,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 10000,
+   "depth_weight": 2.0,
+   "scaled": false,
+   "tag": "C_depth_dw2p0_10000",
+   "psnr": 27.69,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 450.5,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 3000,
+   "depth_weight": 0.0,
+   "scaled": true,
+   "tag": "D_depth_scaled_3000",
+   "psnr": 27.72,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 56.6,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 5000,
+   "depth_weight": 0.0,
+   "scaled": true,
+   "tag": "D_depth_scaled_5000",
+   "psnr": 28.94,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 82.0,
+   "exit": 0
+  },
+  {
+   "mode": "sfm",
+   "steps": 5000,
+   "depth_weight": 0.0,
+   "scaled": true,
+   "tag": "D_sfm_scaled_5000",
+   "psnr": 28.59,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 71.5,
+   "exit": 0
+  },
+  {
+   "mode": "depth",
+   "steps": 10000,
+   "depth_weight": 0.0,
+   "scaled": true,
+   "tag": "D_depth_scaled_10000",
+   "psnr": 30.04,
+   "gaussians": null,
+   "depth_loss": null,
+   "seconds": 150.6,
+   "exit": 0
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "image": "C:\\Users\\Tianyue.Wang23\\Downloads\\dsh\\3DSBSmodel\\raw\\12月5日\\SV_20261205_205057.jpg",
+ "box": [
+  1280,
+  1615,
+  2430,
+  1955
+ ],
+ "name": "键盘",
+ "verdict": "PASS",
+ "problems": [],
+ "warnings": [],
+ "two_faces": false
+}
